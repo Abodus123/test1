@@ -5,6 +5,6 @@ TOKEN = '8591507570:AAHwAu7bfsmwI0jjFBbMwWommBbpsIFOqdk'
 dp = Dispatcher()
 @dp.message(commands=["start"])
 async def start(message):
-    await message.answer('Hello')
+    await message.answer('Привет')
 
 asyncio.run(dp.start_polling(Bot(token=TOKEN)))

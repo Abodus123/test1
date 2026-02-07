@@ -11,3 +11,4 @@ async def start(message):
 asyncio.run(dp.start_polling(Bot(token=TOKEN)))
 print('new')
 print('new2')
+git = 1
